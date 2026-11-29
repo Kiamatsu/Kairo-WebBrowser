@@ -1,0 +1,10 @@
+
+{
+    "name": "MyBrowser AdBlock",
+    "version": "1.0",
+    "description": "Blocks adverts using WebKit content filters",
+    "type": "content-filter",
+    "enabled": true,
+    "rules": "rules.json"
+}
+
