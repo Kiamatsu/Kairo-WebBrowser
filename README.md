@@ -1,4 +1,4 @@
-[google346193b48c1b8bfa.html](https://github.com/user-attachments/files/35590169/google346193b48c1b8bfa.html)# Kairo 1.0
+
 
 A small GTK3 and WebKitGTK-based web browser written in C.
 
